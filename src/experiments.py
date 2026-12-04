@@ -60,12 +60,34 @@ print("Best MSE with six orbits:", best_mse_6)
 print("Best phases:", best_phases_6)
 
 
-print("\n--- Best solution visualization ---")
+print("\n--- BEST SOLUTION: 47 SPACECRAFT ---")
 
-udp.plot_signal(best_solution)
+# Ngarkojme zgjidhjen me 47 spacecraft
+best_solution_47 = np.load(
+    "results/best_solution_47.npy"
+)
+
+# Kontrollojme rezultatin
+fitness, count, mse = udp.fitness(
+    best_solution_47,
+    postprocess=True
+)
+
+print("Spacecraft:", count)
+print("MSE:", mse)
+print("Feasible:", mse <= 0.05)
+
+# Vizualizimi
+udp.plot_signal(best_solution_47)
+
+# Ruajme grafikun
+plt.savefig(
+    "../results/visualization_47.png",
+    dpi=300,
+    bbox_inches="tight"
+)
+
 plt.show()
-
-
 
 
 print("\n--- Experiment 3: Testing individual orbits ---")

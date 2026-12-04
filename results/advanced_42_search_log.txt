@@ -1,0 +1,6 @@
+Advanced local search finished
+Spacecraft: 42
+MSE: 0.053874538745
+Feasible (MSE <= 0.05): False
+Candidate file: best_solution_42_advanced_candidate.npy
+Base file untouched: best_solution_43.npy
