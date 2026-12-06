@@ -9,7 +9,7 @@ from lta_udp import celestial_morse_code
 
 udp = celestial_morse_code()
 
-SRC = os.path.join(BASE, "results", "candidate_29_dive_E574_1796493016.npy")
+SRC = os.path.join(BASE, "results", "best_solution_29_v19.npy")
 
 # Lexo zgjidhjen
 x = np.load(SRC).astype(float)
